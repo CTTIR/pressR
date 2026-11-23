@@ -35,7 +35,7 @@ resource_files:
 [![R-CMD-check](https://github.com/CTTIR/pressR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/pressR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/pressR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/pressR/)
 [![Codecov test coverage](https://codecov.io/gh/CTTIR/pressR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/pressR?branch=main)
-[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Licence: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
@@ -127,5 +127,8 @@ use the central 80 percent of saved cycles and an untrimmed mean.
 
 ## Source
 
-Nyikos S, et al. (2005). *Pferdeheilkunde* 21:187-198, abstract p.187.
+Nyikos S, et al. (2005). Measurements of saddle pressure in conjunction with
+back problems in horses. *Pferdeheilkunde* 21:187-198, abstract p.187; six-mask
+scheme in Methods and Fig. 1, p.189.
+[doi:10.21836/PEM20050301](https://doi.org/10.21836/PEM20050301).
 [Original article](https://pferdeheilkunde.de/files/20050301.pdf).

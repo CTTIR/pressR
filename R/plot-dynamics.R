@@ -88,7 +88,7 @@ pr_plot_pressure_time <- function(trial, show_cycles = FALSE) {
     ggplot2::theme_minimal(base_size = 11)
 }
 
-#' Plot Center of Pressure Trajectory
+#' Plot Centre of Pressure Trajectory
 #'
 #' @param trial A [pr_trial] object.
 #' @param show_layout Logical. Draw sensor grid in background. Default `TRUE`.
@@ -120,7 +120,8 @@ pr_plot_cop <- function(trial, show_layout = TRUE,
     p <- p + ggplot2::geom_point(
       data = trial$layout$coords_mm,
       ggplot2::aes(x = .data$x_mm, y = .data$y_mm),
-      colour = "grey85", size = 0.7
+      # Dense grids (platforms, seat mats) would merge into a solid grey block.
+      colour = "grey85", size = if (trial$layout$n_sensors > 400L) 0.2 else 0.7
     )
   }
   if (color_by == "time") {
@@ -143,7 +144,7 @@ pr_plot_cop <- function(trial, show_layout = TRUE,
   p +
     ggplot2::coord_fixed() +
     ggplot2::labs(
-      title = "Center of pressure",
+      title = "Centre of pressure",
       x = sprintf("x (%s)", .coordinate_label(trial$layout)), y = sprintf("y (%s)", .coordinate_label(trial$layout))
     ) +
     ggplot2::theme_minimal(base_size = 11)
@@ -151,7 +152,7 @@ pr_plot_cop <- function(trial, show_layout = TRUE,
 
 #' COP Butterfly Plot Across Gait Cycles
 #'
-#' Overlays COP trajectories from each detected stance phase, centered on
+#' Overlays COP trajectories from each detected stance phase, centred on
 #' heel strike.
 #'
 #' @param trial A [pr_trial] object.

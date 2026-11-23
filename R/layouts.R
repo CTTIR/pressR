@@ -53,7 +53,7 @@
   m[18, 3:4] <- TRUE  # 2
 
   # Sum: 6+6+8+8+7+6+5+5+5+5+5+5+5+7+7+4+3+2 = 99
-  stopifnot(sum(m) == 99)
+  if (sum(m) != 99L) cli::cli_abort("Bad insole mask.", .internal = TRUE)
   m
 }
 
@@ -219,7 +219,7 @@ pr_layout_mat <- function(size = c("16", "32")) {
 
 .saddle_horse_active <- function() {
   m <- matrix(TRUE, 16, 16)
-  # Withers cutout: rows 1-2, cols 7-10
+  # Withers cut-out: rows 1-2, cols 7-10
   m[1:2, 7:10] <- FALSE
   m
 }
@@ -265,8 +265,9 @@ pr_layout_mat <- function(size = c("16", "32")) {
 #' published research protocols.
 #'
 #' @param type Character. `"horse"` (default) for equine saddle fitting
-#'   with 6-region mask (cranial / middle / caudal x left / right per
-#'   Werner et al. 2002), or `"bicycle"` for bicycle saddle with
+#'   with 6-region mask (cranial / middle / caudal x left / right, the
+#'   six-mask scheme of Nyikos et al. 2005, \doi{10.21836/PEM20050301},
+#'   p.189), or `"bicycle"` for bicycle saddle with
 #'   ischial/perineal regions.
 #'
 #' @return A [pr_layout] with application-specific region masks.
@@ -385,7 +386,7 @@ pr_layout_seat <- function(type = c("wheelchair", "car", "office")) {
   m[5, 4:9] <- TRUE
   m[6, 4:9] <- TRUE
   # Total 5+4+5+6+6+6 = 32
-  stopifnot(sum(m) == 32)
+  if (sum(m) != 32L) cli::cli_abort("Bad glove mask.", .internal = TRUE)
   m
 }
 
@@ -417,7 +418,7 @@ pr_layout_glove <- function() {
   )
 }
 
-# ---------- catalog --------------------------------------------------------
+# ---------- catalogue --------------------------------------------------------
 
 #' List All Built-In Sensor Layouts
 #'

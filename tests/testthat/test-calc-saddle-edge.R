@@ -46,3 +46,27 @@ test_that("pr_calc_saddle_slip errors on non-left/right masks", {
   bad <- pr_mask_saddle_6(tr$layout)  # named cranial_left etc, no 'left'
   expect_error(pr_calc_saddle_slip(tr, masks = bad))
 })
+
+test_that("pr_calc_saddle_slip treats a mean at the threshold consistently", {
+  tr <- pr_example_trial("saddle_horse")
+  si <- pr_calc_saddle_slip(tr)$symmetry_index_mean
+  at <- pr_calc_saddle_slip(tr, slip_threshold = abs(si))
+  # Formerly dominant_side was a side while is_asymmetric was FALSE.
+  expect_false(at$is_asymmetric)
+  expect_equal(at$dominant_side, "balanced")
+  below <- pr_calc_saddle_slip(tr, slip_threshold = abs(si) / 2)
+  expect_true(below$is_asymmetric)
+  expect_equal(below$dominant_side, if (si > 0) "left" else "right")
+})
+
+test_that("pr_calc_saddle_slip refuses a recording without frames", {
+  layout <- pr_layout_saddle("horse")
+  empty <- pr_trial(matrix(numeric(0), 0, layout$n_sensors), numeric(0), layout)
+  # This used to fail inside the comparison with a bare missing-value error.
+  expect_error(pr_calc_saddle_slip(empty), "no frames")
+  # A recording with frames but no load stays balanced.
+  idle <- pr_trial(matrix(0, 3, layout$n_sensors), c(0, 0.02, 0.04), layout)
+  res <- pr_calc_saddle_slip(idle)
+  expect_equal(res$symmetry_index_mean, 0)
+  expect_equal(res$dominant_side, "balanced")
+})
