@@ -42,8 +42,14 @@ Useful links:
 
 ## Author
 
-**Maintainer**: R. Heller <raban.heller@uni-ulm.de>
+**Maintainer**: R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm
+University) \[copyright holder\]
 
 Authors:
 
-- R. Heller <raban.heller@uni-ulm.de>
+- R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm University)
+  \[copyright holder\]
+
+- Silvio Rubner
+
+- Michaela Schneider
