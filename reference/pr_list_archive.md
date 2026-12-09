@@ -30,6 +30,6 @@ pr_list_archive(zip)
 #> # A tibble: 1 × 3
 #>   path       size date               
 #>   <chr>     <int> <dttm>             
-#> 1 trial.csv    19 2026-12-09 11:06:36
+#> 1 trial.csv    19 2026-12-09 12:30:38
 unlink(c(src, zip), recursive = TRUE)
 ```
