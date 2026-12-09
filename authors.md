@@ -4,6 +4,10 @@
 
 - **R. Heller**. Author, maintainer, copyright holder.
 
+- **Silvio Rubner**. Author.
+
+- **Michaela Schneider**. Author.
+
 ## Citation
 
 Source:
