@@ -3,7 +3,11 @@ Title: Pressure Distribution Analysis for Capacitive Sensor Systems
 Version: 0.3.0
 Authors@R: c(
     person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph")),
+    person("Nils", "Kasselmann", role = "aut"),
+    person("Vinzent", "Forstmeier", role = "aut"),
     person("Silvio", "Rubner", role = "aut"),
+    person("Gerhard", "Achatz", role = "aut"),
+    person("Thomas", "Körner", role = "aut"),
     person("Michaela", "Schneider", role = "aut")
   )
 Description: Parse, analyse, and visualise pressure distribution data from
