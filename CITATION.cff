@@ -7,6 +7,10 @@ doi: 10.5281/zenodo.21889954
 authors:
 - family-names: Heller
   given-names: R.
+- family-names: Rubner
+  given-names: Silvio
+- family-names: Schneider
+  given-names: Michaela
 repository-code: https://github.com/CTTIR/pressR
 license: MIT
 identifiers:

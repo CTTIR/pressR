@@ -1,8 +1,11 @@
 Package: pressR
 Title: Pressure Distribution Analysis for Capacitive Sensor Systems
 Version: 0.3.0
-Authors@R: person("R.", "Heller", email = "raban.heller@uni-ulm.de",
-    role = c("aut", "cre", "cph"))
+Authors@R: c(
+    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph")),
+    person("Silvio", "Rubner", role = "aut"),
+    person("Michaela", "Schneider", role = "aut")
+  )
 Description: Parse, analyse, and visualise pressure distribution data from
     capacitive sensor systems. Provides predefined sensor coordinate layouts
     for in-shoe pressure measurement, saddle pressure mapping (equine and
