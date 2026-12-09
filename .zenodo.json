@@ -5,7 +5,8 @@
   "description": "<p>pressR parses, analyses and visualises pressure distribution recordings from capacitive sensor mats and insoles. It ships predefined sensor coordinate layouts for in-shoe pressure measurement, saddle pressure mapping for both equine and bicycle use, seating assessment and barefoot pedography, so that raw sensor grids can be interpreted anatomically. Analysis functions cover peak pressure, centre of pressure, pressure-time integrals, regional summaries using anatomical masks, symmetry indices and gait cycle detection. An interactive application supports data exploration and report generation. It is intended for biomechanics, rehabilitation and ergonomics researchers working with pressure-sensing hardware.</p>",
   "creators": [
     {
-      "name": "Heller, R."
+      "name": "Heller, R.",
+      "affiliation": "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"
     },
     {
       "name": "Kasselmann, Nils"
