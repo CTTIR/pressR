@@ -101,8 +101,8 @@
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/CTTIR/pressR" class="external-link">pressR</a></span><span class="op">)</span></span></code></pre></div>
 <p>Plantar-pressure measurement is used in pedography, gait analysis,
-and diabetic-foot risk assessment. This vignette demonstrates the
-workflow using a synthetic in-shoe insole trial.</p>
+and diabetic-foot risk assessment. The workflow is illustrated using a
+synthetic in-shoe insole trial.</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">trial</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/pr_example_trial.html">pr_example_trial</a></span><span class="op">(</span><span class="st">"insole"</span><span class="op">)</span></span>
 <span><span class="va">trial</span></span>
@@ -188,8 +188,8 @@ numeric value.</p>
 <h2 id="composite-foot-report">Composite foot report<a class="anchor" aria-label="anchor" href="#composite-foot-report"></a>
 </h2>
 <p><code><a href="../reference/pr_plot_foot_report.html">pr_plot_foot_report()</a></code> returns four component plots.
-Display them separately here so labels and legends remain readable at
-the article width. The HTML/PDF report from
+Display the figures separately to maintain the legibility of labels and
+legends at the article width. The HTML/PDF report from
 <code>pr_export_report(trial, path, template = "foot")</code> uses these
 same components.</p>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">

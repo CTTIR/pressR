@@ -16,7 +16,7 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 library(pressR)
 ```
 
-This vignette demonstrates descriptive saddle-pressure analysis using
+The descriptive analysis of saddle pressure is illustrated using
 synthetic measurements. Source-specific observations are not universal
 diagnostic limits.
 

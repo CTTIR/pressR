@@ -31,7 +31,7 @@ from capacitive sensor systems. It provides:
 
 ## Load a layout
 
-Every trial is tied to a `pr_layout` object that describes the sensor
+Each trial is linked to a `pr_layout` object that describes the sensor
 geometry. For example, a 99-sensor in-shoe pressure insole:
 
 ``` r
@@ -117,8 +117,8 @@ pr_summary(trial)
 
 ## Regional analysis
 
-With the insole layout’s default region masks you get one row per
-anatomical region:
+With the default region masks of the insole layout, each row corresponds
+to one anatomical region:
 
 ``` r
 

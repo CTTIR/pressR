@@ -119,8 +119,8 @@ regional analysis, gait-cycle detection, saddle-fit checks),</li>
 <div class="section level2">
 <h2 id="load-a-layout">Load a layout<a class="anchor" aria-label="anchor" href="#load-a-layout"></a>
 </h2>
-<p>Every trial is tied to a <code>pr_layout</code> object that describes
-the sensor geometry. For example, a 99-sensor in-shoe pressure
+<p>Each trial is linked to a <code>pr_layout</code> object that
+describes the sensor geometry. For example, a 99-sensor in-shoe pressure
 insole:</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">layout</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/pr_layout_insole.html">pr_layout_insole</a></span><span class="op">(</span><span class="op">)</span></span>
@@ -189,8 +189,8 @@ common biomechanical parameters:</p>
 <div class="section level2">
 <h2 id="regional-analysis">Regional analysis<a class="anchor" aria-label="anchor" href="#regional-analysis"></a>
 </h2>
-<p>With the insole layout’s default region masks you get one row per
-anatomical region:</p>
+<p>With the default region masks of the insole layout, each row
+corresponds to one anatomical region:</p>
 <div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/pr_calc_regional.html">pr_calc_regional</a></span><span class="op">(</span><span class="va">trial</span><span class="op">)</span></span>
 <span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 7 × 6</span></span></span>

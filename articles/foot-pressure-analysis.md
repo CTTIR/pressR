@@ -17,8 +17,8 @@ library(pressR)
 ```
 
 Plantar-pressure measurement is used in pedography, gait analysis, and
-diabetic-foot risk assessment. This vignette demonstrates the workflow
-using a synthetic in-shoe insole trial.
+diabetic-foot risk assessment. The workflow is illustrated using a
+synthetic in-shoe insole trial.
 
 ``` r
 
@@ -122,10 +122,10 @@ pr_ref_diabetic_foot()
 ## Composite foot report
 
 [`pr_plot_foot_report()`](https://cttir.github.io/pressR/reference/pr_plot_foot_report.md)
-returns four component plots. Display them separately here so labels and
-legends remain readable at the article width. The HTML/PDF report from
-`pr_export_report(trial, path, template = "foot")` uses these same
-components.
+returns four component plots. Display the figures separately to maintain
+the legibility of labels and legends at the article width. The HTML/PDF
+report from `pr_export_report(trial, path, template = "foot")` uses
+these same components.
 
 ``` r
 
