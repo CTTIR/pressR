@@ -50,8 +50,9 @@ knitr::opts_chunk$set(
 library(pressR)
 ```
 
-This vignette demonstrates descriptive saddle-pressure analysis using synthetic
-measurements. Source-specific observations are not universal diagnostic limits.
+The descriptive analysis of saddle pressure is illustrated using synthetic
+measurements. Source-specific observations are not universal diagnostic
+limits.
 
 ## Load the saddle layout
 
