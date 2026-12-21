@@ -73,14 +73,14 @@ path <- tempfile(fileext = ".lock")
 pr_lock_table(design, path)
 
 pr_verify_lock(design, path)
-#> ✔ Lock verified: /tmp/RtmpyTiWbq/file19ca8b00eb.lock matches `x` (3 rows x 3
+#> ✔ Lock verified: /tmp/RtmpsqEW0p/file19c214638f74.lock matches `x` (3 rows x 3
 #>   columns, md5 "7da244a0").
 
 # One edited value: same shape, same names, different content.
 edited <- design
 edited$n_frames[1] <- 11999L
 ok <- pr_verify_lock(edited, path)
-#> ✖ Lock mismatch for /tmp/RtmpyTiWbq/file19ca8b00eb.lock.
+#> ✖ Lock mismatch for /tmp/RtmpsqEW0p/file19c214638f74.lock.
 #> • Content: same shape and names, different values (md5 7da244a0 -> 275f51a2).
 #> ℹ Unchanged: rows, columns, and types.
 ok

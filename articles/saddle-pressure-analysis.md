@@ -45,7 +45,7 @@ trial
 #> • Sampling: 50 Hz
 #> • Sensors: 248
 #> • Subject: "HORSE01"
-#> • Date: "2026-12-18"
+#> • Date: "2026-12-21"
 #> • Condition: "walk"
 ```
 
