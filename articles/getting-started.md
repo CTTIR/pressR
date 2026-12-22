@@ -1,6 +1,12 @@
 # Getting Started with pressR
 
+Package maintainer R. Heller ([ORCID
+0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))
+
 ![pressR logo](figures/logo.svg)![pressR logo](figures/logo-dark.svg)
+
+The Zenodo DOI `10.5281/zenodo.21889954` is reserved for `pressR` and
+will resolve after publication.
 
 [![R-CMD-check](https://github.com/CTTIR/pressR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/pressR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/pressR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/pressR/)
@@ -71,7 +77,7 @@ trial
 #> • Sampling: 50 Hz
 #> • Sensors: 99
 #> • Subject: "EX01"
-#> • Date: "2026-12-21"
+#> • Date: "2026-12-22"
 #> • Condition: "walking"
 ```
 
